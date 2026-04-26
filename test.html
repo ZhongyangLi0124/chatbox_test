@@ -31,12 +31,13 @@
       .shell { max-width: 820px; margin: 28px auto; padding: 0 18px; }
       h1 { font-size: 1.5rem; margin: 0 0 18px; font-weight: 600;
            letter-spacing: -0.01em; }
+      /* Match the .brand mark from the Quest microsite (github-page branch). */
       .quest-name {
         font-family: "Source Serif 4", "Source Serif Pro", ui-serif, Georgia, serif;
         font-style: italic;
         font-weight: 700;
         color: inherit;
-        letter-spacing: 0.005em;
+        letter-spacing: -0.005em;
       }
       .card {
         background: var(--paper);
@@ -117,8 +118,8 @@
             <select id="mem">
               <option value="vanilla">vanilla</option>
               <option value="condenser" selected>condenser</option>
-              <option value="discard-all">discard-all</option>
-              <option value="hide-tool-results">hide-tool-results</option>
+              <option value="discard_all">discard_all</option>
+              <option value="hide_tool_result">hide_tool_result</option>
             </select>
           </div>
           <div>
